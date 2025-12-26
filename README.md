@@ -194,6 +194,6 @@ handleCustomEvent(
 
 ---
 
-**作者**：[JIAN]  
+**作者**：Cindy He  
 **專案網站**：[Project URL]  
-**聯繫方式**：[yun199905@gmail.com]
+**聯繫方式**：yun199905@gmail.com
